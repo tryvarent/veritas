@@ -1,0 +1,29 @@
+{
+  "completed": true,
+  "failed": false,
+  "final_response": "**4,932,258,286,400,000 wei**",
+  "tool_calls": [
+    {
+      "name": "verify_onchain_transaction",
+      "arguments": "{\"tx_hash\":\"0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4\",\"chain\":\"robinhood\",\"detail\":\"summary\"}"
+    }
+  ],
+  "tool_results": [
+    "{\"display_report\": \"Receipt status: success | Native transaction value: 49322582864000 wei | Provider verdict: provider_agreement | Receipts observed: 2/2 | Finality: not evaluated.\", \"chain\": \"robinhood\", \"transaction_hash\": \"0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4\", \"summary\": {\"verdict\": \"provider_agreement\", \"observed_receipts\": 2, \"total_providers\": 2, \"receipt_status\": \"success\", \"transaction_value_wei\": \"49322582864000\", \"block_number\": 140679486, \"finality\": \"not_evaluated\"}, \"limitations\": [\"RPC agreement is corroboration, not cryptographic proof.\", \"A failed receipt does not reveal the failure cause.\", \"A successful source transaction does not establish bridge delivery.\", \"Finality is not evaluated in this prototype.\", \"Transaction value is the requested native-asset value, not proof of token delivery.\", \"RPC providers may share underlying infrastructure.\"], \"report_sha256\": \"3ace91fa9adb6fcd9358133ce18f16f0a3e97103761d8fe83db1ba827f93d9b9\"}"
+  ],
+  "prompt": "What is the transaction status and native value in wei for 0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4 on Robinhood Chain? Use live evidence and keep the answer brief.",
+  "evaluation": {
+    "version": "0.9",
+    "runtime_commit": "9bf295f6d8cab2ca3a6e1cc731b4992a7d715a10",
+    "model": "Qwen3.5-0.8B-Q4_0 local via llama.cpp b13435",
+    "automatic_tool_selection": "pass",
+    "backend_live_provider_agreement": "pass",
+    "backend_status_and_value": "pass",
+    "model_final_status": "missing",
+    "model_final_value": "failed (100x inflated)",
+    "overall_natural_language_answer": "failed",
+    "expected_wei": "49322582864000",
+    "reported_wei": "4932258286400000",
+    "notes": "The local AI output is not authoritative. The native backend report was correct. v0.9.1 introduces a deterministic slash command, tested separately."
+  }
+}

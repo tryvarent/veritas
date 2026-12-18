@@ -1,0 +1,6 @@
+name: onchain-evidence
+version: 0.9.1
+description: Read-only multi-chain EVM transaction evidence corroboration
+
+provides_tools:
+  - verify_onchain_transaction

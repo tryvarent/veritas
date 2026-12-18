@@ -1,0 +1,31 @@
+test_agreement (test_evidence.Tests.test_agreement) ... ok
+test_base_chain (test_evidence.Tests.test_base_chain) ... ok
+test_compact_report (test_evidence.Tests.test_compact_report) ... ok
+test_disagreement (test_evidence.Tests.test_disagreement) ... ok
+test_duplicate_endpoint (test_evidence.Tests.test_duplicate_endpoint) ... ok
+test_full_report (test_evidence.Tests.test_full_report) ... ok
+test_invalid_hash (test_evidence.Tests.test_invalid_hash) ... ok
+test_not_observed (test_evidence.Tests.test_not_observed) ... ok
+test_pending (test_evidence.Tests.test_pending) ... ok
+test_robinhood_chain (test_evidence.Tests.test_robinhood_chain) ... ok
+test_summary_disagreement (test_evidence.Tests.test_summary_disagreement) ... ok
+test_summary_success (test_evidence.Tests.test_summary_success) ... ok
+test_tx_block_mismatch (test_evidence.Tests.test_tx_block_mismatch) ... ok
+test_unavailable (test_evidence.Tests.test_unavailable) ... ok
+test_unsupported (test_evidence.Tests.test_unsupported) ... ok
+test_value_disagreement (test_evidence.Tests.test_value_disagreement) ... ok
+test_value_precision (test_evidence.Tests.test_value_precision) ... ok
+test_wrong_chain (test_evidence.Tests.test_wrong_chain) ... ok
+test_bad_input_not_reported_as_success (test_native_adapter.NativeAdapterTests.test_bad_input_not_reported_as_success) ... ok
+test_default_is_robinhood_compact (test_native_adapter.NativeAdapterTests.test_default_is_robinhood_compact) ... ok
+test_direct_command_default_exact_report (test_native_adapter.NativeAdapterTests.test_direct_command_default_exact_report) ... ok
+test_direct_command_explicit_chain (test_native_adapter.NativeAdapterTests.test_direct_command_explicit_chain) ... ok
+test_direct_command_failure_no_false_status (test_native_adapter.NativeAdapterTests.test_direct_command_failure_no_false_status) ... ok
+test_direct_command_invalid_input_no_rpc (test_native_adapter.NativeAdapterTests.test_direct_command_invalid_input_no_rpc) ... ok
+test_explicit_chain_not_overridden (test_native_adapter.NativeAdapterTests.test_explicit_chain_not_overridden) ... ok
+test_full_report_keeps_observations (test_native_adapter.NativeAdapterTests.test_full_report_keeps_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.033s
+
+OK

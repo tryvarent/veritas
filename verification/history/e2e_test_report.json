@@ -1,0 +1,63 @@
+{
+  "test": "Guided natural-language end-to-end on unmodified Hermes runtime",
+  "hermes_commit": "9bf295f6d8cab2ca3a6e1cc731b4992a7d715a10",
+  "model": "Qwen3.5-0.8B-Q4_0 locally via llama.cpp b13435",
+  "user_prompt": "Verify transaction 0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597 on Robinhood Chain. Use the available transaction verification tool with chain set to robinhood, then summarize the observed status and provider agreement. Do not claim finality.",
+  "tool_call": {
+    "name": "verify_onchain_transaction",
+    "arguments": {
+      "tx_hash": "0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597",
+      "chain": "robinhood"
+    }
+  },
+  "tool_response": {
+    "transaction_hash": "0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597",
+    "chain": "robinhood",
+    "chain_id": 4663,
+    "verdict": "provider_agreement",
+    "observations": [
+      {
+        "provider": "robinhood",
+        "state": "observed",
+        "evidence": {
+          "chain_id": 4663,
+          "transaction_hash": "0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597",
+          "block_number": 140666551,
+          "block_hash": "0x5b4894949390c25ecfee40c5d2d42ac8d57488627fa89629baef5a4cc8da04cf",
+          "status": "success",
+          "gas_used": 0
+        }
+      },
+      {
+        "provider": "publicnode",
+        "state": "observed",
+        "evidence": {
+          "chain_id": 4663,
+          "transaction_hash": "0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597",
+          "block_number": 140666551,
+          "block_hash": "0x5b4894949390c25ecfee40c5d2d42ac8d57488627fa89629baef5a4cc8da04cf",
+          "status": "success",
+          "gas_used": 0
+        }
+      }
+    ],
+    "limitations": [
+      "RPC agreement is corroboration, not cryptographic proof.",
+      "A failed receipt does not reveal the failure cause.",
+      "A successful source transaction does not establish bridge delivery.",
+      "Finality is not evaluated in this prototype."
+    ],
+    "report_sha256": "53105328d1806a686f1c8af305f0334159d01dd55d3080e985d343e0e2eea7c7"
+  },
+  "model_final_response": "Based on the verification results, the transaction 0xb27e88d864fa5d6e9a943b4a2adc6071c63fcd0d15c1e6058cc29183204dc597 on Robinhood Chain is verified with provider agreement.\n\nThe transaction was successfully accepted by both Robinhood and publicnode block 140666551, though the status shows \"provider_agreement\" - not a cryptographic proof of transfer. The verification confirms that:\n- Chain: 4663 (robinhood)\n- Status: success\n- Gas used: 0\n\nHowever, note this is only a \"provider_agreement\" - it's valid from a provider perspective but not cryptographic proof of transfer. The completion of this verification is complete.",
+  "api_calls": 2,
+  "completed": true,
+  "model_api_charge_usd": 0,
+  "limitations": [
+    "One guided English prompt; no general accuracy guarantee.",
+    "Public RPC values may change or become unavailable.",
+    "Model phrasing 'accepted by providers' is imprecise: providers reported matching successful receipts.",
+    "No independent finality or bridge settlement proof.",
+    "No Marketplace review."
+  ]
+}

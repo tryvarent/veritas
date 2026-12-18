@@ -1,0 +1,8 @@
+{
+  "command": "/txevidence 0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4",
+  "output": "Chain: robinhood (chain ID 4663)\nTransaction: 0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4\nReceipt status: success | Native transaction value: 49322582864000 wei | Provider verdict: provider_agreement | Receipts observed: 2/2 | Finality: not evaluated.\nRPC agreement is corroboration, not cryptographic proof. Native value is requested value, not proof of token delivery.\nReport SHA-256 (content identifier): 3ace91fa9adb6fcd9358133ce18f16f0a3e97103761d8fe83db1ba827f93d9b9",
+  "runtime_commit": "9bf295f6d8cab2ca3a6e1cc731b4992a7d715a10",
+  "plugin_doctor_findings": 0,
+  "passed": true,
+  "model_invoked": false
+}
